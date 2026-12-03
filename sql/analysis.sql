@@ -1,0 +1,3 @@
+-- analysis.sql: 12+ queries comentadas (dias 5 e 6)
+-- Requisitos: JOINs de 3+ tabelas, CTEs, LAG(), RANK(), médias móveis,
+-- top 10 municípios com maior subida de renda face ao rendimento

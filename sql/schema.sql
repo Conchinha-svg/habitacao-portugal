@@ -1,0 +1,2 @@
+-- schema.sql: tabelas, chaves primárias e estrangeiras (dia 4)
+-- Referência de códigos: dim_municipio (nomenclatura do INE)

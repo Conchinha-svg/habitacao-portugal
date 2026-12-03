@@ -1,0 +1,21 @@
+# Power BI (.pbip): ficheiros locais e cache que não vão para o Git
+powerbi/**/.pbi/localSettings.json
+powerbi/**/.pbi/cache.abf
+*.pbix.bak
+
+# Bases de dados locais (recriáveis a partir de sql/schema.sql)
+*.duckdb
+*.duckdb.wal
+*.db
+
+# Python
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
