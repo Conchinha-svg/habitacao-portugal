@@ -60,7 +60,9 @@ A tabela de municípios do INE é a referência para todos os códigos. Todas as
 | dados.gov.pt | Estações de transporte | Ponto | CSV / GeoJSON | _dia 2_ | |
 | INE (nomenclaturas) | Códigos e nomes de municípios, distritos e NUTS | Município | CSV | _dia 2_ | |
 
-**Registo de trocas de fonte:** _nenhuma até agora._
+**Registo de trocas de fonte:**
+
+PORDATA → INE (Base de dados) para ganho médio mensal e população residente. Motivo: mesma origem dos dados, mas com códigos NUTS 2024 para ligar à tabela de municípios.
 
 ## 6. Modelo de dados
 
