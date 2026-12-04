@@ -74,9 +74,27 @@ _A preencher no dia 8 (diagrama do esquema em estrela)._
 
 ## 7. Limitações
 
-_A preencher a partir do dia 2._
+## Limitações
 
-<!-- anos em falta, municípios sem dados por segredo estatístico, diferenças de periodicidade entre fontes, etc. -->
+- **Rendas de novos contratos, não de todos os contratos.** O indicador do INE mede só os contratos novos dos últimos 12 meses. Contratos antigos, geralmente mais baratos, ficam de fora, por isso o valor sobrestima a renda que a maioria dos inquilinos paga.
+- **Série de rendas revista (Metodologia 2026).** Em setembro de 2026, o INE reviu toda a série de rendas desde 2020, com dados novos da Autoridade Tributária. O projeto usa só a série revista e não a compara com valores publicados antes.
+- **Rendas com muitas falhas fora das cidades.** 46 municípios não têm nenhum valor de renda publicado e 57 não têm valor no trimestre mais recente, sobretudo no interior e nas ilhas, onde há poucos contratos novos. A acessibilidade pelo arrendamento cobre cerca de 250 municípios, contra 304 na compra.
+- **Municípios sem preço de venda.** Corvo e Santa Cruz das Flores não têm nenhum valor publicado, e outros 36 municípios têm trimestres em falta (3,5% das células). Ficam como "sem dados" no relatório, nunca como zero.
+- **Periodicidades e anos diferentes.** As vendas cobrem do 4.º T 2019 ao 2.º T 2026, as rendas do 1.º T 2020 ao 2.º T 2026, o ganho médio de 2021 a 2024 e a população de 2021 a 2025. A acessibilidade calcula-se de 2021 em diante; para 2025 e 2026 usa-se o ganho de 2024. O relatório indica sempre o ano de cada valor.
+- **Ganho médio mensal por local de trabalho.** O indicador refere-se a trabalhadores por conta de outrem a tempo completo, contados no município onde trabalham e não onde vivem. Ficam de fora os independentes, os desempregados e os pensionistas. Exemplos: Castro Verde (2 346 €), Alcochete (2 498 €) e Sines (2 190 €) superam Lisboa (2 121 €) por concentrarem emprego industrial bem pago, enquanto Odivelas (1 256 €) fica muito abaixo, por muitos dos seus residentes trabalharem em Lisboa.
+- **Mudança de método na população.** Desde 2021, as estimativas anuais de população do INE são de base administrativa (até 2020 assentavam nos Censos). O projeto usa a população só a partir de 2021.
+- **Inside Airbnb cobre só duas áreas.** Lisboa inclui 16 municípios do distrito de Lisboa (sem a Península de Setúbal) e Porto inclui os 17 municípios da AM Porto. Cada ficheiro é um retrato de setembro de 2026 e cobre só o Airbnb (não o Booking nem outras plataformas). Para comparar o alojamento local em todo o país, usa-se o RNAL.
+- **RNAL conta registos, não atividade.** Um registo de alojamento local não garante que o alojamento esteja ativo, e há atividade que não está registada. As coordenadas do RNAL são pouco fiáveis, por isso a localização usa o código de freguesia.
+- **Transportes só para comboio e metro.** Há estações ferroviárias para todo o país e estações de metro para Lisboa e Porto. Autocarros, elétricos e barcos ficam de fora.
+- **Códigos geográficos.** Todas as fontes do INE usam NUTS 2024. As fontes sem código (Inside Airbnb e estações IP) ligam-se pelo nome do município, através de uma tabela de correspondência verificada.
+
+## Registo de trocas de fonte
+
+| Data | Antes | Depois | Motivo |
+|------|-------|--------|--------|
+| 2026-12-04 | PORDATA (ganho médio mensal e população residente) | INE, Base de dados | Mesma origem dos dados, mas com códigos NUTS 2024 para ligar à tabela de municípios. |
+| 2026-12-04 | INE, rendas anuais | INE, rendas trimestrais (Metodologia 2026) | Série mais detalhada e já revista. |
+| 2026-12-04 | DGT, CAOP | (não usada) | Desnecessária: as ligações fazem-se por código ou nome de município. |
 
 ## Como abrir o projeto
 
